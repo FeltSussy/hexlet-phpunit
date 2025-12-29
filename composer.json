@@ -22,7 +22,8 @@
     },
     "files": [
       "src/Utils.php",
-      "src/CalculateArea.php"
+      "src/CalculateArea.php",
+      "src/StringReverse.php"
     ]
   },
   "autoload-dev": {
