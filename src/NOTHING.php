@@ -85,3 +85,73 @@ function filterEmpty($tree) {
 }
 
 print_r(filterEmpty($htmlTree));
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Реализуйте функцию changeClass, которая принимает на вход 
+html-дерево и заменяет во всех узлах переданное имя класса на новое. 
+Имена классов передаются через параметры.
+
+<?php
+
+use function App\changeClass\changeClass;
+
+$tree = [
+    'name' => 'div',
+    'type' => 'tag-internal',
+    'className' => 'hexlet-community',
+    'children' => [
+        [
+            'name' => 'div',
+            'type' => 'tag-internal',
+            'className' => 'old-class',
+            'children' => [],
+        ],
+        [
+            'name' => 'div',
+            'type' => 'tag-internal',
+            'className' => 'old-class',
+            'children' => [],
+        ],
+    ],
+];
+
+$result = changeClass($tree, 'old-class', 'new-class');
+// Результат:
+// [
+//     'name' => 'div',
+//     'type' => 'tag-internal',
+//     'className' => 'hexlet-community',
+//     'children' => [
+//         [
+//             'name' => 'div',
+//             'type' => 'tag-internal',
+//             'className' => 'new-class',
+//             'children' => [],
+//         ],
+//         [
+//             'name' => 'div',
+//             'type' => 'tag-internal',
+//             'className' => 'new-class',
+//             'children' => [],
+//         ],
+//     ],
+// ]
